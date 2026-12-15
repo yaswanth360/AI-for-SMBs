@@ -1,0 +1,4 @@
+# Changes to security-sensitive paths need a maintainer's review.
+/SECURITY.md      @yaswanth360
+/runner/          @yaswanth360
+/.github/         @yaswanth360

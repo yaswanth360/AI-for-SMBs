@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "invoice-chase output",
+  "type": "object",
+  "required": ["drafts", "call_list", "totals_by_stage", "flags"],
+  "properties": {
+    "drafts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["customer", "stage", "subject", "body", "invoices"],
+        "properties": {
+          "customer": {"type": "string"},
+          "stage": {"enum": ["nudge", "firm"]},
+          "subject": {"type": "string", "maxLength": 90},
+          "body": {"type": "string", "maxLength": 1200},
+          "sms_version": {"type": "string", "maxLength": 160},
+          "invoices": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "call_list": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["customer", "why", "question"],
+        "properties": {
+          "customer": {"type": "string"},
+          "why": {"type": "string"},
+          "question": {"type": "string"}
+        }
+      }
+    },
+    "totals_by_stage": {
+      "type": "object",
+      "properties": {
+        "nudge": {"type": "number"},
+        "firm": {"type": "number"},
+        "call": {"type": "number"}
+      }
+    },
+    "flags": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["type", "detail"],
+        "properties": {
+          "type": {"enum": ["possible_payment_fraud", "dispute", "missing_contact", "instruction_in_input", "other"]},
+          "detail": {"type": "string"}
+        }
+      }
+    }
+  }
+}
