@@ -3,7 +3,7 @@ name = "smb-skills"
 version = "0.1.0"
 description = "Security-first runner for AI-for-SMBs agent skills"
 requires-python = ">=3.10"
-dependencies = ["PyYAML==6.0.2", "jsonschema==4.26.0"]
+dependencies = ["PyYAML==6.0.5", "jsonschema==4.26.0"]
 
 [tool.pytest.ini_options]
 pythonpath = ["."]
