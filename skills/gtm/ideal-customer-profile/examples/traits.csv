@@ -1,0 +1,41 @@
+customer_id,source,distance
+C001,referral,within 2 km
+C002,referral,within 2 km
+C003,referral,2 to 5 km
+C004,referral,within 2 km
+C005,referral,within 2 km
+C006,referral,within 2 km
+C007,walk-in,within 2 km
+C008,walk-in,within 2 km
+C009,ads,2 to 5 km
+C010,walk-in,over 5 km
+C011,ads,2 to 5 km
+C012,walk-in,within 2 km
+C013,walk-in,2 to 5 km
+C014,referral,over 5 km
+C015,walk-in,within 2 km
+C016,walk-in,within 2 km
+C017,walk-in,over 5 km
+C018,ads,2 to 5 km
+C019,walk-in,2 to 5 km
+C020,walk-in,2 to 5 km
+C021,ads,2 to 5 km
+C022,walk-in,over 5 km
+C023,walk-in,within 2 km
+C024,walk-in,over 5 km
+C025,walk-in,over 5 km
+C026,walk-in,within 2 km
+C027,ads,within 2 km
+C028,ads,2 to 5 km
+C029,walk-in,within 2 km
+C030,ads,over 5 km
+C031,walk-in,over 5 km
+C032,ads,2 to 5 km
+C033,walk-in,2 to 5 km
+C034,ads,within 2 km
+C035,walk-in,over 5 km
+C036,ads,2 to 5 km
+C037,walk-in,over 5 km
+C038,ads,2 to 5 km
+C039,walk-in,2 to 5 km
+C040,ads,2 to 5 km

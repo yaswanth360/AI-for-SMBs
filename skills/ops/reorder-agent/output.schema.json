@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "reorder-agent output",
+  "type": "object",
+  "required": ["purchase_orders", "at_risk", "flags"],
+  "properties": {
+    "purchase_orders": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["supplier", "lines", "total", "notes_for_approver"],
+        "properties": {
+          "supplier": {"type": "string"},
+          "lines": {
+            "type": "array",
+            "items": {"type": "object", "required": ["item", "qty"], "properties": {"item": {"type": "string"}, "qty": {"type": "number"}, "reason": {"type": "string"}}}
+          },
+          "total": {"type": "number"},
+          "below_minimum_by": {"type": "number"},
+          "notes_for_approver": {"type": "string"}
+        }
+      }
+    },
+    "at_risk": {"type": "array"},
+    "no_forecast": {"type": "array", "items": {"type": "string"}},
+    "events_to_check": {"type": "array", "items": {"type": "string"}},
+    "flags": {
+      "type": "array",
+      "items": {"type": "object", "required": ["type"], "properties": {"type": {"type": "string"}, "detail": {"type": "string"}}}
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "lead-triage output",
+  "type": "object",
+  "required": ["replies", "lead_cards", "owner_alerts", "handoffs", "flags"],
+  "properties": {
+    "replies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["tier", "body", "slots_offered"],
+        "properties": {
+          "customer_id": {"type": "string"},
+          "tier": {"enum": ["hot", "warm", "cold", "decline"]},
+          "body": {"type": "string", "maxLength": 900},
+          "slots_offered": {"type": "array", "items": {"type": "string"}, "maxItems": 3}
+        }
+      }
+    },
+    "lead_cards": {"type": "array", "items": {"type": "object"}},
+    "owner_alerts": {"type": "array", "items": {"type": "string"}},
+    "handoffs": {"type": "array", "items": {"type": "object"}},
+    "flags": {
+      "type": "array",
+      "items": {"type": "object", "required": ["type"], "properties": {"type": {"type": "string"}, "detail": {"type": "string"}}}
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "promo-planner output",
+  "type": "object",
+  "required": ["plan", "flags"],
+  "properties": {
+    "plan": {
+      "type": "object",
+      "required": ["offer", "audience", "start", "end", "break_even", "capacity_check", "success_measure", "stop_rule"],
+      "properties": {
+        "offer": {"type": "string"},
+        "audience": {"type": "string"},
+        "start": {"type": "string"},
+        "end": {"type": "string"},
+        "break_even": {"type": "string"},
+        "capacity_check": {"type": "string"},
+        "success_measure": {"type": "string"},
+        "control": {"type": "string"},
+        "stop_rule": {"type": "string"}
+      }
+    },
+    "alternatives": {"type": "array", "maxItems": 3, "items": {"type": "string"}},
+    "flags": {"type": "array", "items": {"type": "object", "required": ["type"]}}
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "job-post-writer output",
+  "type": "object",
+  "required": ["post", "interview_kit", "flagged_wording", "missing_from_role_sheet", "flags"],
+  "properties": {
+    "post": {
+      "type": "object",
+      "required": ["title", "summary", "tasks", "must_haves", "nice_to_haves", "pay_range", "hours", "how_to_apply"],
+      "properties": {
+        "title": {"type": "string"},
+        "summary": {"type": "string"},
+        "tasks": {"type": "array", "items": {"type": "string"}},
+        "must_haves": {"type": "array", "items": {"type": "string"}},
+        "nice_to_haves": {"type": "array", "items": {"type": "string"}},
+        "pay_range": {"type": "string"},
+        "hours": {"type": "string"},
+        "how_to_apply": {"type": "string"},
+        "accessibility_line": {"type": "string"}
+      }
+    },
+    "interview_kit": {
+      "type": "object",
+      "required": ["questions", "scoring_sheet"],
+      "properties": {
+        "questions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["question", "ties_to", "good_answer_shows"],
+            "properties": {"question": {"type": "string"}, "ties_to": {"type": "string"}, "good_answer_shows": {"type": "string"}}
+          }
+        },
+        "scoring_sheet": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["question", "score_1", "score_2", "score_3", "score_4"],
+            "properties": {"question": {"type": "string"}, "score_1": {"type": "string"}, "score_2": {"type": "string"}, "score_3": {"type": "string"}, "score_4": {"type": "string"}}
+          }
+        }
+      }
+    },
+    "flagged_wording": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["text", "why", "replacement"],
+        "properties": {"text": {"type": "string"}, "why": {"type": "string"}, "replacement": {"type": "string"}}
+      }
+    },
+    "missing_from_role_sheet": {"type": "array", "items": {"type": "string"}},
+    "flags": {"type": "array", "items": {"type": "object", "required": ["type"]}}
+  }
+}

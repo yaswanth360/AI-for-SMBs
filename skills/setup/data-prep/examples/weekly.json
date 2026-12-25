@@ -1,0 +1,604 @@
+{
+  "weekly": [
+    {
+      "week": "2026-05-04",
+      "item": "butter croissant",
+      "qty": 56.0,
+      "event": ""
+    },
+    {
+      "week": "2026-05-04",
+      "item": "oat milk 1l",
+      "qty": 14.0,
+      "event": ""
+    },
+    {
+      "week": "2026-05-04",
+      "item": "sourdough loaf",
+      "qty": 42.0,
+      "event": ""
+    },
+    {
+      "week": "2026-05-11",
+      "item": "butter croissant",
+      "qty": 55.0,
+      "event": ""
+    },
+    {
+      "week": "2026-05-11",
+      "item": "oat milk 1l",
+      "qty": 14.0,
+      "event": ""
+    },
+    {
+      "week": "2026-05-11",
+      "item": "sourdough loaf",
+      "qty": 35.0,
+      "event": ""
+    },
+    {
+      "week": "2026-05-18",
+      "item": "butter croissant",
+      "qty": 59.0,
+      "event": ""
+    },
+    {
+      "week": "2026-05-18",
+      "item": "oat milk 1l",
+      "qty": 20.0,
+      "event": ""
+    },
+    {
+      "week": "2026-05-18",
+      "item": "sourdough loaf",
+      "qty": 42.0,
+      "event": ""
+    },
+    {
+      "week": "2026-05-25",
+      "item": "butter croissant",
+      "qty": 53.0,
+      "event": ""
+    },
+    {
+      "week": "2026-05-25",
+      "item": "oat milk 1l",
+      "qty": 23.0,
+      "event": ""
+    },
+    {
+      "week": "2026-05-25",
+      "item": "sourdough loaf",
+      "qty": 37.0,
+      "event": ""
+    },
+    {
+      "week": "2026-06-01",
+      "item": "butter croissant",
+      "qty": 58.0,
+      "event": ""
+    },
+    {
+      "week": "2026-06-01",
+      "item": "oat milk 1l",
+      "qty": 25.0,
+      "event": ""
+    },
+    {
+      "week": "2026-06-01",
+      "item": "sourdough loaf",
+      "qty": 38.0,
+      "event": ""
+    },
+    {
+      "week": "2026-06-08",
+      "item": "butter croissant",
+      "qty": 62.0,
+      "event": ""
+    },
+    {
+      "week": "2026-06-08",
+      "item": "oat milk 1l",
+      "qty": 22.0,
+      "event": ""
+    },
+    {
+      "week": "2026-06-08",
+      "item": "sourdough loaf",
+      "qty": 38.0,
+      "event": ""
+    },
+    {
+      "week": "2026-06-15",
+      "item": "butter croissant",
+      "qty": 55.0,
+      "event": ""
+    },
+    {
+      "week": "2026-06-15",
+      "item": "oat milk 1l",
+      "qty": 20.0,
+      "event": ""
+    },
+    {
+      "week": "2026-06-15",
+      "item": "sourdough loaf",
+      "qty": 44.0,
+      "event": ""
+    },
+    {
+      "week": "2026-06-22",
+      "item": "butter croissant",
+      "qty": 53.0,
+      "event": ""
+    },
+    {
+      "week": "2026-06-22",
+      "item": "oat milk 1l",
+      "qty": 28.0,
+      "event": ""
+    },
+    {
+      "week": "2026-06-22",
+      "item": "sourdough loaf",
+      "qty": 37.0,
+      "event": ""
+    },
+    {
+      "week": "2026-06-29",
+      "item": "butter croissant",
+      "qty": 79.0,
+      "event": "Summer street fair"
+    },
+    {
+      "week": "2026-06-29",
+      "item": "oat milk 1l",
+      "qty": 53.0,
+      "event": "Summer street fair"
+    },
+    {
+      "week": "2026-06-29",
+      "item": "sourdough loaf",
+      "qty": 59.0,
+      "event": "Summer street fair"
+    },
+    {
+      "week": "2026-07-06",
+      "item": "butter croissant",
+      "qty": 65.0,
+      "event": ""
+    },
+    {
+      "week": "2026-07-06",
+      "item": "oat milk 1l",
+      "qty": 28.0,
+      "event": ""
+    },
+    {
+      "week": "2026-07-06",
+      "item": "sourdough loaf",
+      "qty": 39.0,
+      "event": ""
+    },
+    {
+      "week": "2026-07-13",
+      "item": "butter croissant",
+      "qty": 61.0,
+      "event": ""
+    },
+    {
+      "week": "2026-07-13",
+      "item": "oat milk 1l",
+      "qty": 18.0,
+      "event": ""
+    },
+    {
+      "week": "2026-07-13",
+      "item": "sourdough loaf",
+      "qty": 39.0,
+      "event": ""
+    },
+    {
+      "week": "2026-07-20",
+      "item": "butter croissant",
+      "qty": 57.0,
+      "event": ""
+    },
+    {
+      "week": "2026-07-20",
+      "item": "oat milk 1l",
+      "qty": 26.0,
+      "event": ""
+    },
+    {
+      "week": "2026-07-20",
+      "item": "sourdough loaf",
+      "qty": 45.0,
+      "event": ""
+    },
+    {
+      "week": "2026-07-27",
+      "item": "butter croissant",
+      "qty": 62.0,
+      "event": ""
+    },
+    {
+      "week": "2026-07-27",
+      "item": "oat milk 1l",
+      "qty": 18.0,
+      "event": ""
+    },
+    {
+      "week": "2026-07-27",
+      "item": "sourdough loaf",
+      "qty": 31.0,
+      "event": ""
+    },
+    {
+      "week": "2026-08-03",
+      "item": "butter croissant",
+      "qty": 54.0,
+      "event": ""
+    },
+    {
+      "week": "2026-08-03",
+      "item": "oat milk 1l",
+      "qty": 28.0,
+      "event": ""
+    },
+    {
+      "week": "2026-08-03",
+      "item": "sourdough loaf",
+      "qty": 38.0,
+      "event": ""
+    },
+    {
+      "week": "2026-08-10",
+      "item": "butter croissant",
+      "qty": 64.0,
+      "event": ""
+    },
+    {
+      "week": "2026-08-10",
+      "item": "oat milk 1l",
+      "qty": 21.0,
+      "event": ""
+    },
+    {
+      "week": "2026-08-10",
+      "item": "sourdough loaf",
+      "qty": 35.0,
+      "event": ""
+    },
+    {
+      "week": "2026-08-17",
+      "item": "butter croissant",
+      "qty": 44.0,
+      "event": "closed day"
+    },
+    {
+      "week": "2026-08-17",
+      "item": "oat milk 1l",
+      "qty": 14.0,
+      "event": "closed day"
+    },
+    {
+      "week": "2026-08-17",
+      "item": "sourdough loaf",
+      "qty": 30.0,
+      "event": "closed day"
+    },
+    {
+      "week": "2026-08-24",
+      "item": "butter croissant",
+      "qty": 54.0,
+      "event": ""
+    },
+    {
+      "week": "2026-08-24",
+      "item": "oat milk 1l",
+      "qty": 21.0,
+      "event": ""
+    },
+    {
+      "week": "2026-08-24",
+      "item": "sourdough loaf",
+      "qty": 36.0,
+      "event": ""
+    },
+    {
+      "week": "2026-08-31",
+      "item": "butter croissant",
+      "qty": 64.0,
+      "event": ""
+    },
+    {
+      "week": "2026-08-31",
+      "item": "oat milk 1l",
+      "qty": 29.0,
+      "event": ""
+    },
+    {
+      "week": "2026-08-31",
+      "item": "sourdough loaf",
+      "qty": 47.0,
+      "event": ""
+    },
+    {
+      "week": "2026-09-07",
+      "item": "butter croissant",
+      "qty": 59.0,
+      "event": ""
+    },
+    {
+      "week": "2026-09-07",
+      "item": "oat milk 1l",
+      "qty": 21.0,
+      "event": ""
+    },
+    {
+      "week": "2026-09-07",
+      "item": "sourdough loaf",
+      "qty": 43.0,
+      "event": ""
+    },
+    {
+      "week": "2026-09-14",
+      "item": "butter croissant",
+      "qty": 52.0,
+      "event": ""
+    },
+    {
+      "week": "2026-09-14",
+      "item": "oat milk 1l",
+      "qty": 16.0,
+      "event": ""
+    },
+    {
+      "week": "2026-09-14",
+      "item": "sourdough loaf",
+      "qty": 33.0,
+      "event": ""
+    },
+    {
+      "week": "2026-09-21",
+      "item": "butter croissant",
+      "qty": 64.0,
+      "event": ""
+    },
+    {
+      "week": "2026-09-21",
+      "item": "oat milk 1l",
+      "qty": 13.0,
+      "event": ""
+    },
+    {
+      "week": "2026-09-21",
+      "item": "sourdough loaf",
+      "qty": 34.0,
+      "event": ""
+    },
+    {
+      "week": "2026-09-28",
+      "item": "butter croissant",
+      "qty": 54.0,
+      "event": ""
+    },
+    {
+      "week": "2026-09-28",
+      "item": "oat milk 1l",
+      "qty": 25.0,
+      "event": ""
+    },
+    {
+      "week": "2026-09-28",
+      "item": "sourdough loaf",
+      "qty": 39.0,
+      "event": ""
+    },
+    {
+      "week": "2026-10-05",
+      "item": "butter croissant",
+      "qty": 60.0,
+      "event": ""
+    },
+    {
+      "week": "2026-10-05",
+      "item": "oat milk 1l",
+      "qty": 23.0,
+      "event": ""
+    },
+    {
+      "week": "2026-10-05",
+      "item": "sourdough loaf",
+      "qty": 36.0,
+      "event": ""
+    },
+    {
+      "week": "2026-10-12",
+      "item": "butter croissant",
+      "qty": 66.0,
+      "event": ""
+    },
+    {
+      "week": "2026-10-12",
+      "item": "oat milk 1l",
+      "qty": 21.0,
+      "event": ""
+    },
+    {
+      "week": "2026-10-12",
+      "item": "sourdough loaf",
+      "qty": 30.0,
+      "event": ""
+    },
+    {
+      "week": "2026-10-19",
+      "item": "butter croissant",
+      "qty": 63.0,
+      "event": ""
+    },
+    {
+      "week": "2026-10-19",
+      "item": "oat milk 1l",
+      "qty": 31.0,
+      "event": ""
+    },
+    {
+      "week": "2026-10-19",
+      "item": "sourdough loaf",
+      "qty": 32.0,
+      "event": ""
+    },
+    {
+      "week": "2026-10-26",
+      "item": "butter croissant",
+      "qty": 62.0,
+      "event": ""
+    },
+    {
+      "week": "2026-10-26",
+      "item": "oat milk 1l",
+      "qty": 27.0,
+      "event": ""
+    },
+    {
+      "week": "2026-10-26",
+      "item": "sourdough loaf",
+      "qty": 45.0,
+      "event": ""
+    },
+    {
+      "week": "2026-11-02",
+      "item": "butter croissant",
+      "qty": 64.0,
+      "event": ""
+    },
+    {
+      "week": "2026-11-02",
+      "item": "oat milk 1l",
+      "qty": 24.0,
+      "event": ""
+    },
+    {
+      "week": "2026-11-02",
+      "item": "sourdough loaf",
+      "qty": 40.0,
+      "event": ""
+    },
+    {
+      "week": "2026-11-09",
+      "item": "butter croissant",
+      "qty": 64.0,
+      "event": ""
+    },
+    {
+      "week": "2026-11-09",
+      "item": "oat milk 1l",
+      "qty": 16.0,
+      "event": ""
+    },
+    {
+      "week": "2026-11-09",
+      "item": "sourdough loaf",
+      "qty": 37.0,
+      "event": ""
+    },
+    {
+      "week": "2026-11-16",
+      "item": "butter croissant",
+      "qty": 56.0,
+      "event": ""
+    },
+    {
+      "week": "2026-11-16",
+      "item": "oat milk 1l",
+      "qty": 19.0,
+      "event": ""
+    },
+    {
+      "week": "2026-11-16",
+      "item": "sourdough loaf",
+      "qty": 36.0,
+      "event": ""
+    },
+    {
+      "week": "2026-11-23",
+      "item": "butter croissant",
+      "qty": 90.0,
+      "event": "Black Friday half-price pastries"
+    },
+    {
+      "week": "2026-11-23",
+      "item": "oat milk 1l",
+      "qty": 41.0,
+      "event": "Black Friday half-price pastries"
+    },
+    {
+      "week": "2026-11-23",
+      "item": "sourdough loaf",
+      "qty": 65.0,
+      "event": "Black Friday half-price pastries"
+    },
+    {
+      "week": "2026-11-30",
+      "item": "butter croissant",
+      "qty": 62.0,
+      "event": ""
+    },
+    {
+      "week": "2026-11-30",
+      "item": "oat milk 1l",
+      "qty": 25.0,
+      "event": ""
+    },
+    {
+      "week": "2026-11-30",
+      "item": "sourdough loaf",
+      "qty": 43.0,
+      "event": ""
+    },
+    {
+      "week": "2026-12-07",
+      "item": "butter croissant",
+      "qty": 62.0,
+      "event": ""
+    },
+    {
+      "week": "2026-12-07",
+      "item": "oat milk 1l",
+      "qty": 20.0,
+      "event": ""
+    },
+    {
+      "week": "2026-12-07",
+      "item": "sourdough loaf",
+      "qty": 41.0,
+      "event": ""
+    }
+  ],
+  "removed": [
+    {
+      "line": 43,
+      "reason": "duplicate"
+    },
+    {
+      "line": 183,
+      "reason": "closed day"
+    },
+    {
+      "line": 229,
+      "reason": "return"
+    }
+  ],
+  "event_weeks": [
+    "2026-06-29",
+    "2026-11-23"
+  ],
+  "items": [
+    "butter croissant",
+    "oat milk 1l",
+    "sourdough loaf"
+  ],
+  "weeks_covered": 32
+}

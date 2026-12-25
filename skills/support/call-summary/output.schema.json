@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "call-summary output",
+  "type": "object",
+  "required": ["summary", "action_items", "follow_up_drafts", "flags"],
+  "properties": {
+    "summary": {"type": "array", "items": {"type": "string", "maxLength": 200}, "maxItems": 5},
+    "action_items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["action", "owner"],
+        "properties": {"action": {"type": "string"}, "owner": {"type": "string"}, "due": {"type": "string"}}
+      }
+    },
+    "open_questions": {"type": "array", "items": {"type": "string"}},
+    "follow_up_drafts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["subject", "body"],
+        "properties": {"to": {"type": "string"}, "subject": {"type": "string", "maxLength": 90}, "body": {"type": "string", "maxLength": 900}}
+      }
+    },
+    "flags": {
+      "type": "array",
+      "items": {"type": "object", "required": ["type"], "properties": {"type": {"type": "string"}, "detail": {"type": "string"}}}
+    }
+  }
+}

@@ -11,6 +11,9 @@ skill touches, then by cost.
 | Card or bank numbers | No model. The runner strips them | Nothing to gain, a lot to lose |
 | High volume, simple jobs (tagging tickets) | Small local model (7-14B parameters) | Near-zero running cost |
 
+## Where you choose
+Each skill folder has a `config.yaml` with `route: local` or `route: hosted` and the model for each. The defaults are local. Environment variables override every skill at once.
+
 ## Running locally
 Any server that speaks the OpenAI-compatible chat API works: Ollama, llama.cpp's server,
 LM Studio or vLLM. Point the runner at it:
@@ -19,7 +22,7 @@ LM Studio or vLLM. Point the runner at it:
 export SMB_PROVIDER=openai_compatible
 export SMB_BASE_URL=http://localhost:11434/v1
 export SMB_MODEL=<the model you pulled>
-python -m smb_skills run skills/finance/invoice-chase --input examples/aging.csv
+cd runner && python -m smb_skills run ../skills/finance/invoice-chase --input invoices=../skills/finance/invoice-chase/examples/aging.csv
 ```
 
 Skills marked `local_ok: true` have been written to work with small instruction-tuned models.

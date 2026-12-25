@@ -1,0 +1,7 @@
+# Master record for an invented cafe. Every listing is compared with this file.
+name: Juniper Lane Cafe
+address: 12 Harbor Road, Millbrook
+phone: (555) 555-0142
+website: juniperlane.example.com
+hours: Mon-Fri 7:00-15:00; Sat-Sun 8:00-14:00
+categories: [Cafe, Bakery, Breakfast restaurant]

@@ -6,3 +6,9 @@ __pycache__/
 .pytest_cache/
 runs/
 *.log
+
+# Created when you run skills; they hold your own decisions and logs
+logs/
+approvals/
+briefings/
+evals-results/

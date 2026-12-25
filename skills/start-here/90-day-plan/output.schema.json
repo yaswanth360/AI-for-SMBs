@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "90-day-plan output",
+  "type": "object",
+  "required": ["plan", "flags"],
+  "properties": {
+    "plan": {
+      "type": "object",
+      "required": ["hours_per_week", "pilot_1", "weeks", "stop_rules"],
+      "properties": {
+        "hours_per_week": {"type": "number"},
+        "approver": {"type": "string"},
+        "pilot_1": {"type": "object", "required": ["task", "skill"], "properties": {"task": {"type": "string"}, "skill": {"type": "string"}, "baseline": {"type": "string"}}},
+        "pilot_2": {"type": "object", "properties": {"task": {"type": "string"}, "skill": {"type": "string"}, "function": {"type": "string"}}},
+        "weeks": {
+          "type": "array",
+          "items": {"type": "object", "required": ["when", "phase", "actions"], "properties": {
+            "when": {"type": "string"}, "phase": {"type": "string"},
+            "actions": {"type": "array", "items": {"type": "string"}},
+            "decision": {"type": "string"}}}
+        },
+        "stop_rules": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "notes": {"type": "array", "items": {"type": "string"}},
+    "flags": {"type": "array", "items": {"type": "object", "required": ["type", "detail"], "properties": {"type": {"type": "string"}, "detail": {"type": "string"}}}}
+  }
+}

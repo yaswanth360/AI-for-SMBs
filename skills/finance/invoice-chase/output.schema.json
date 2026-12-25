@@ -2,20 +2,31 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "invoice-chase output",
   "type": "object",
-  "required": ["drafts", "call_list", "totals_by_stage", "flags"],
+  "required": ["drafts", "disputed_for_owner", "call_list", "flags"],
   "properties": {
     "drafts": {
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["customer", "stage", "subject", "body", "invoices"],
+        "required": ["customer_id", "stage", "invoices", "subject", "body"],
         "properties": {
-          "customer": {"type": "string"},
-          "stage": {"enum": ["nudge", "firm"]},
+          "customer_id": {"type": "string"},
+          "stage": {"enum": ["friendly", "firm", "final"]},
+          "invoices": {"type": "array", "items": {"type": "string"}, "minItems": 1},
           "subject": {"type": "string", "maxLength": 90},
-          "body": {"type": "string", "maxLength": 1200},
-          "sms_version": {"type": "string", "maxLength": 160},
-          "invoices": {"type": "array", "items": {"type": "string"}}
+          "body": {"type": "string", "maxLength": 1500, "pattern": "\\[PAYMENT_INSTRUCTIONS\\]"}
+        }
+      }
+    },
+    "disputed_for_owner": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["invoice_id", "customer_id", "summary"],
+        "properties": {
+          "invoice_id": {"type": "string"},
+          "customer_id": {"type": "string"},
+          "summary": {"type": "string"}
         }
       }
     },
@@ -23,29 +34,28 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["customer", "why", "question"],
+        "required": ["customer_id", "why", "question"],
         "properties": {
-          "customer": {"type": "string"},
+          "customer_id": {"type": "string"},
           "why": {"type": "string"},
           "question": {"type": "string"}
         }
       }
     },
-    "totals_by_stage": {
+    "monthly_sheet": {
       "type": "object",
       "properties": {
-        "nudge": {"type": "number"},
-        "firm": {"type": "number"},
-        "call": {"type": "number"}
+        "overdue_balance": {"type": "number"},
+        "days_sales_outstanding": {"type": ["number", "null"]}
       }
     },
     "flags": {
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["type", "detail"],
+        "required": ["type"],
         "properties": {
-          "type": {"enum": ["possible_payment_fraud", "dispute", "missing_contact", "instruction_in_input", "other"]},
+          "type": {"type": "string"},
           "detail": {"type": "string"}
         }
       }

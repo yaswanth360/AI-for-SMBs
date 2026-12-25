@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "proposal-writer output",
+  "type": "object",
+  "required": ["proposal", "flags"],
+  "properties": {
+    "proposal": {
+      "type": "object",
+      "required": ["title", "scope", "price", "body_markdown"],
+      "properties": {
+        "title": {"type": "string"},
+        "goal": {"type": "string"},
+        "scope": {"type": "array", "items": {"type": "string"}},
+        "not_included": {"type": "array", "items": {"type": "string"}},
+        "timeline": {"type": "array", "items": {"type": "string"}},
+        "price": {"type": "object"},
+        "open_questions": {"type": "array", "items": {"type": "string"}},
+        "body_markdown": {"type": "string", "maxLength": 6000}
+      }
+    },
+    "flags": {
+      "type": "array",
+      "items": {"type": "object", "required": ["type"], "properties": {"type": {"type": "string"}, "detail": {"type": "string"}}}
+    }
+  }
+}

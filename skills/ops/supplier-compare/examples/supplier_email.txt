@@ -1,0 +1,4 @@
+From: sales at hilltop-supply.example.com
+Subject: Our flour prices
+
+Thanks for asking. Prices are in the attached sheet. We can deliver Tuesdays and Fridays.

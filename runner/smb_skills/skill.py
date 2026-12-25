@@ -75,6 +75,16 @@ def validate(front: dict, body: str) -> list[str]:
         problems.append(f"unknown data_classes: {sorted(unknown)}")
     if "payment" in (meta.get("data_classes") or []):
         problems.append("skills may not declare the payment data class; payment data is never sent to a model")
+    tool = meta.get("tool")
+    if tool:
+        from .tools import TOOLS
+
+        if tool not in TOOLS:
+            problems.append(f"metadata.tool {tool!r} is not a known calculator (see docs/tools.md)")
+    if meta.get("proposals") is not None and not isinstance(meta.get("proposals"), list):
+        problems.append("metadata.proposals must be a list of output keys")
+    if risk in {"R1", "R2"} and not meta.get("proposals") and meta.get("function") != "agents":
+        problems.append("R1 and R2 skills must list the output keys that go to the approval queue in metadata.proposals")
     if "untrusted_input" not in body:
         problems.append("Guardrails must state how <untrusted_input> content is treated")
     for section in ("## What it does", "## What to hand it", "## Steps", "## Output", "## Guardrails"):

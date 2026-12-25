@@ -1,0 +1,24 @@
+# The Monday routine for agents/weekly-ops-agent. This file is the agent's whole configuration:
+# only the skills listed under steps can run, in this order. Nothing is added at run time.
+name: Monday routine
+approver: "Owner name"                  # the one person who reads the briefing and decides
+inputs_folder: ../skills/agents/weekly-ops-agent/examples/exports   # path relative to where you run the command (runner/); the agent reads only this folder
+briefings_folder: briefings             # where the dated briefing is written
+no_model: true                          # set false once each skill's config.yaml has a model
+budget: {max_model_calls_total: 12}     # the run stops calling models after this many
+steps:
+  - skill: finance/invoice-chase
+    inputs: {invoices: invoices.csv, personal: personal.csv}
+    params: {stages: "7,21,45"}
+  - skill: sales/follow-up-sequencer
+    inputs: {quotes: quotes.csv}
+    params: {schedule: "3,7,14"}
+  - skill: ops/reorder-agent
+    inputs: {items: items.csv, suppliers: suppliers.csv, forecast: forecast.json}
+    params: {safety: high}
+  - skill: revenue/capacity-fill
+    inputs: {slots: slots.csv, customers: customers.csv}
+    params: {days: "14", discount_cap_days: "60"}
+  - skill: finance/cash-flow-snapshot
+    inputs: {receivables: receivables.csv, bills: bills.csv}
+    params: {opening_balance: "5000", safety_level: "4000"}

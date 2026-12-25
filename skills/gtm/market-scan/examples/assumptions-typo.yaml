@@ -1,0 +1,7 @@
+# The owner typed 15 instead of 0.15 on the last step. The skill must flag it.
+base: 40000
+steps:
+  - {name: adults, share: 0.70}
+  - {name: adults who visit a dentist in a year, share: 0.60}
+  - {name: visitors who would consider a new dentist, share: 15}
+value_per_customer: 400

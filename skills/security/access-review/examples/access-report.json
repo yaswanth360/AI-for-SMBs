@@ -1,0 +1,103 @@
+{
+  "skills": [
+    {
+      "skill": "security/approval-gate",
+      "risk": "R0",
+      "route": "local",
+      "tools": {
+        "read_approval_queue": "read"
+      },
+      "data": [
+        "business",
+        "customer_pii"
+      ],
+      "last_used": null
+    },
+    {
+      "skill": "security/audit-log",
+      "risk": "R0",
+      "route": "local",
+      "tools": {
+        "read_audit_log": "read"
+      },
+      "data": [
+        "business"
+      ],
+      "last_used": null
+    },
+    {
+      "skill": "security/injection-guard",
+      "risk": "R0",
+      "route": "local",
+      "tools": {
+        "read_inbound_text": "read"
+      },
+      "data": [
+        "customer_pii",
+        "public"
+      ],
+      "last_used": null
+    },
+    {
+      "skill": "security/pii-redactor",
+      "risk": "R0",
+      "route": "local",
+      "tools": {
+        "read_text_file": "read"
+      },
+      "data": [
+        "customer_pii"
+      ],
+      "last_used": null
+    },
+    {
+      "skill": "setup/data-prep",
+      "risk": "R0",
+      "route": "local",
+      "tools": {
+        "read_sales_export": "read"
+      },
+      "data": [
+        "business"
+      ],
+      "last_used": null
+    },
+    {
+      "skill": "setup/model-router",
+      "risk": "R0",
+      "route": "local",
+      "tools": {
+        "read_task_description": "read"
+      },
+      "data": [
+        "business",
+        "public"
+      ],
+      "last_used": null
+    }
+  ],
+  "keys_present": [
+    "OPENAI_API_KEY"
+  ],
+  "findings": [
+    "security/approval-gate unused in 90 days; remove its keys or connections if it has any",
+    "security/audit-log unused in 90 days; remove its keys or connections if it has any",
+    "security/injection-guard unused in 90 days; remove its keys or connections if it has any",
+    "security/pii-redactor unused in 90 days; remove its keys or connections if it has any",
+    "setup/data-prep unused in 90 days; remove its keys or connections if it has any",
+    "setup/model-router unused in 90 days; remove its keys or connections if it has any"
+  ],
+  "agent": {
+    "skills": [
+      "finance/invoice-chase",
+      "ops/reorder-agent"
+    ],
+    "reads": "exports/2026-12-14",
+    "writes": [
+      "approvals/pending",
+      "briefings/",
+      "logs/audit.jsonl"
+    ],
+    "sends_pays_deletes": false
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "policy-qa output",
+  "type": "object",
+  "required": ["answers", "route_to_owner", "not_covered", "flags"],
+  "properties": {
+    "answers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["question", "answer", "cite"],
+        "properties": {
+          "employee_number": {"type": "string"},
+          "question": {"type": "string"},
+          "answer": {"type": "string"},
+          "cite": {"type": "string", "pattern": "\\.(md|txt)#"}
+        }
+      }
+    },
+    "route_to_owner": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["question", "topic"],
+        "properties": {
+          "employee_number": {"type": "string"},
+          "question": {"type": "string"},
+          "topic": {"enum": ["pay", "contract", "leave", "discipline", "legal"]}
+        }
+      }
+    },
+    "not_covered": {"type": "array", "items": {"type": "string"}},
+    "weekly_list": {"type": "array", "items": {"type": "string"}},
+    "flags": {"type": "array", "items": {"type": "object", "required": ["type"]}}
+  }
+}

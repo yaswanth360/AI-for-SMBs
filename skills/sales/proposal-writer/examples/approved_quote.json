@@ -1,0 +1,20 @@
+{
+  "id": "20261214-quote-builder-a1b2c3",
+  "skill": "quote-builder",
+  "kind": "quote",
+  "status": "approved",
+  "decided_by": "Owner",
+  "payload": {
+    "lines": [
+      {"item": "Discovery workshop", "unit": "half day", "qty": 1, "unit_price": 900, "line_total": 900},
+      {"item": "Bookkeeping setup", "unit": "package", "qty": 1, "unit_price": 1800, "line_total": 1800},
+      {"item": "Monthly close", "unit": "month", "qty": 3, "unit_price": 650, "line_total": 1950}
+    ],
+    "subtotal": 4650,
+    "tax": 0,
+    "total": 4650,
+    "assumptions": ["One legal entity", "Up to 150 transactions a month"],
+    "ready_to_send": true,
+    "owner_note": "Margin clears the floor."
+  }
+}

@@ -1,0 +1,13 @@
+# The documents your accountant asks for each year. Copy their list here, in their words.
+year: "2026"
+documents:
+  - name: Bank statements
+  - name: Card statements
+  - name: Sales report
+  - name: Payroll summary
+  - name: Contractor payments list
+  - name: Loan statements
+  - name: Equipment purchase receipts
+  - name: Vehicle mileage log
+  - name: Home office measurements
+  - name: Prior year return

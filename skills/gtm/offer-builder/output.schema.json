@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "offer-builder output",
+  "type": "object",
+  "required": [
+    "offers",
+    "flags"
+  ],
+  "properties": {
+    "offers": {
+      "type": "array",
+      "minItems": 0,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "audience",
+          "price_point",
+          "proof",
+          "test_plan"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "audience": {
+            "type": "string"
+          },
+          "promise": {
+            "type": "string"
+          },
+          "price_point": {
+            "type": "object",
+            "required": [
+              "item",
+              "price"
+            ],
+            "properties": {
+              "item": {
+                "type": "string"
+              },
+              "price": {
+                "type": "string"
+              },
+              "from_price_list": {
+                "type": "boolean"
+              }
+            }
+          },
+          "proof": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "test_plan": {
+            "type": "object",
+            "required": [
+              "channel",
+              "duration",
+              "success_measure",
+              "stop_rule"
+            ],
+            "properties": {
+              "channel": {
+                "type": "string"
+              },
+              "budget": {
+                "type": "string"
+              },
+              "duration": {
+                "type": "string"
+              },
+              "success_measure": {
+                "type": "string"
+              },
+              "stop_rule": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "flags": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "type",
+          "detail"
+        ],
+        "properties": {
+          "type": {
+            "type": "string"
+          },
+          "detail": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

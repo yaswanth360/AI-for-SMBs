@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "capacity-fill output",
+  "type": "object",
+  "required": ["offers", "flags"],
+  "properties": {
+    "offers": {
+      "type": "array",
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["window", "offer", "booking_limit", "ends", "audience", "customers", "subject", "body"],
+        "properties": {
+          "window": {"type": "string"},
+          "offer": {"type": "string"},
+          "booking_limit": {"type": ["integer", "string"]},
+          "ends": {"type": "string"},
+          "audience": {"type": "string"},
+          "customers": {"type": "integer"},
+          "subject": {"type": "string", "maxLength": 90},
+          "body": {"type": "string", "maxLength": 700}
+        }
+      }
+    },
+    "left_alone": {"type": "array", "items": {"type": "string"}},
+    "flags": {"type": "array", "items": {"type": "object", "required": ["type"]}}
+  }
+}

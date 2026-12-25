@@ -1,0 +1,6 @@
+quote_id,customer_id,sent_date,status,last_contact_date,opted_out,nudges_sent
+Q201,C014,2026-12-10,open,2026-12-10,no,0
+Q202,C022,2026-12-04,open,2026-12-08,no,1
+Q203,C045,2026-11-28,open,2026-12-05,no,2
+Q204,C050,2026-12-01,won,2026-12-09,no,1
+Q205,C071,2026-12-02,open,2026-12-02,yes,0

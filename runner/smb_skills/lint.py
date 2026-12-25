@@ -23,6 +23,8 @@ def lint_tree(root: Path) -> list[str]:
         names.add(skill.name)
         if skill.meta.get("function") != folder.parent.name:
             problems.append(f"{folder}: metadata.function must match parent folder '{folder.parent.name}'")
+        if not (folder / "config.yaml").exists():
+            problems.append(f"{folder}: missing config.yaml (where the model runs)")
         evals = folder / "evals" / "cases.yaml"
         if not evals.exists():
             problems.append(f"{folder}: missing evals/cases.yaml")

@@ -1,0 +1,4 @@
+Message ID: M201
+Customer: C301
+Channel: email
+Hi, I just ordered the bench. How long until it gets here?

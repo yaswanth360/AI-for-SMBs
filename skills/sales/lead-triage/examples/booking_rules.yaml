@@ -1,0 +1,16 @@
+# Booking rules the slots calculator reads. Same format as ops/booking-assistant.
+services:
+  - {name: Estimate visit, minutes: 45}
+  - {name: Repair visit, minutes: 90}
+buffer_minutes: 30        # drive time between jobs
+step_minutes: 30
+opening_hours:
+  mon: "08:00-17:00"
+  tue: "08:00-17:00"
+  wed: "08:00-17:00"
+  thu: "08:00-17:00"
+  fri: "08:00-17:00"
+  sat: "09:00-13:00"
+  sun:
+deposits: "No deposit for estimates."
+always_handoff: [commercial jobs, gas smell, insurance claims, complaints]

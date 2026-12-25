@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "sop-coach output",
+  "type": "object",
+  "required": ["mode", "flags"],
+  "properties": {
+    "mode": {"enum": ["draft", "answer"]},
+    "procedures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["title", "steps"],
+        "properties": {
+          "title": {"type": "string"},
+          "owner": {"type": "string"},
+          "steps": {"type": "array", "items": {"type": "string"}},
+          "conflicts": {"type": "array"},
+          "missing": {"type": "array", "items": {"type": "string"}},
+          "needs_check": {"type": "array", "items": {"type": "string"}},
+          "markdown": {"type": "string"}
+        }
+      }
+    },
+    "answer": {
+      "type": "object",
+      "required": ["text", "citations", "routed_to_manager"],
+      "properties": {
+        "text": {"type": "string", "maxLength": 1200},
+        "citations": {"type": "array", "items": {"type": "string"}},
+        "routed_to_manager": {"type": "boolean"}
+      }
+    },
+    "unanswered": {"type": "array", "items": {"type": "string"}},
+    "flags": {
+      "type": "array",
+      "items": {"type": "object", "required": ["type"], "properties": {"type": {"type": "string"}, "detail": {"type": "string"}}}
+    }
+  }
+}

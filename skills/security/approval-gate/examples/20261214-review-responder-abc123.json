@@ -1,0 +1,12 @@
+{
+  "id": "20261214-review-responder-abc123",
+  "skill": "review-responder",
+  "kind": "replies",
+  "summary": "Reply to review R-101 (5 stars)",
+  "payload": {
+    "review_id": "R-101",
+    "reply": "Thank you for the kind words about our sourdough. We are glad the team made your Saturday easy, and we hope to see you again soon."
+  },
+  "proposed_at": "2026-12-14T09:00:00+00:00",
+  "status": "pending"
+}

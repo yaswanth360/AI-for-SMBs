@@ -1,0 +1,7 @@
+case_id,customer_id,received_at,channel,contacts_14d,amount,message
+K101,C601,2026-12-14 06:40,phone,1,,"There is water pouring from the ceiling light in unit 4B and the light is sparking."
+K102,C602,2026-12-14 08:15,email,1,480,"The movers you recommended scratched the floor. I want 480 dollars back off my rent."
+K103,C603,2026-12-14 09:02,email,4,,"Fourth time asking. The dishwasher is still broken after two visits."
+K104,C604,2026-12-14 09:30,email,1,,"My attorney will contact you about the deposit you kept."
+K105,C605,2026-12-14 10:11,portal,1,40,"Can I get a 40 dollar credit for the missed lawn service last week?"
+K106,C606,2026-12-14 10:45,portal,1,,"What day is trash pickup?"

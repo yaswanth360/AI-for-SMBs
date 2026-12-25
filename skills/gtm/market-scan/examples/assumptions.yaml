@@ -1,0 +1,9 @@
+# Illustrative: a new dental practice in an invented town of 40,000 people (book chapter 5).
+# Every share is an assumption until you add a source. Replace these with your own numbers.
+base: 40000
+base_label: people living within the practice's area
+steps:
+  - {name: adults, share: 0.70, source: "national statistics office age table (check your own)"}
+  - {name: adults who visit a dentist in a year, share: 0.60}
+  - {name: visitors who would consider a new dentist, share: 0.15}
+value_per_customer: 400   # dollars of revenue per new patient per year

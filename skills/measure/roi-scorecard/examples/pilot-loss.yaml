@@ -1,0 +1,8 @@
+name: Review replies pilot
+hours_before: 2
+hours_after: 1.75
+hourly_value: 30
+weeks: 4
+tool_costs: 120
+cash_effect: "None measured."
+customer_measure: "Average reply time to reviews fell from 3 days to 1 day."

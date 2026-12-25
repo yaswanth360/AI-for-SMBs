@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "onboarding-buddy output",
+  "type": "object",
+  "required": ["checklist", "route_to_owner", "gaps_for_owner", "flags"],
+  "properties": {
+    "checklist": {
+      "type": "object",
+      "required": ["role", "start_date", "days", "reading_list"],
+      "properties": {
+        "employee_number": {"type": "string"},
+        "role": {"type": "string"},
+        "start_date": {"type": "string"},
+        "days": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["day", "items"],
+            "properties": {
+              "day": {"type": "string"},
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["task", "cite"],
+                  "properties": {"task": {"type": "string"}, "cite": {"type": "string", "pattern": "\\.(md|txt)#"}}
+                }
+              }
+            }
+          }
+        },
+        "reading_list": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "route_to_owner": {"type": "array", "items": {"type": "string"}},
+    "gaps_for_owner": {"type": "array", "items": {"type": "string"}},
+    "flags": {"type": "array", "items": {"type": "object", "required": ["type"]}}
+  }
+}

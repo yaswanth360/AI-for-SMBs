@@ -1,0 +1,13 @@
+# Where this skill's model runs. Change route to hosted to use a provider's API.
+# Answers and listings are public; local is the default, and hosted is a safe choice here.
+route: local          # local or hosted
+local:
+  provider: openai_compatible
+  base_url: http://localhost:11434/v1   # Ollama. llama.cpp, LM Studio and vLLM servers work too.
+  model: llama3.1:8b                    # any open-weight model you have pulled, such as a Llama or Mistral model
+hosted:
+  provider: anthropic                   # anthropic or openai_compatible
+  model: ""                             # your provider's model id
+budget:
+  max_input_chars: 60000
+  max_model_calls: 2

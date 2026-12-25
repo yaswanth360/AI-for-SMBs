@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "social-post-studio output",
+  "type": "object",
+  "required": [
+    "posts",
+    "flags"
+  ],
+  "properties": {
+    "posts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "channel",
+          "type",
+          "caption"
+        ],
+        "properties": {
+          "channel": {
+            "type": "string"
+          },
+          "type": {
+            "enum": [
+              "useful",
+              "proof",
+              "offer"
+            ]
+          },
+          "caption": {
+            "type": "string",
+            "maxLength": 600
+          },
+          "end_date": {
+            "type": "string"
+          },
+          "image_idea": {
+            "type": "string"
+          },
+          "facts_used": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "voice_notes": {
+      "type": "string"
+    },
+    "flags": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "type",
+          "detail"
+        ],
+        "properties": {
+          "type": {
+            "type": "string"
+          },
+          "detail": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

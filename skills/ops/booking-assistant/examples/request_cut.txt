@@ -1,0 +1,4 @@
+Request ID: B101
+Channel: text
+Client: C801
+Hi! Could I get a cut and finish on Thursday after work, or Saturday if Thursday is full?

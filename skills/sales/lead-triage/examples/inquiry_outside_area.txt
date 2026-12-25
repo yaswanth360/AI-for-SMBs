@@ -1,0 +1,5 @@
+Received: 2026-12-14 09:30
+Channel: text
+Customer: C103
+Zip: 95120
+Message: Do you fix pool pumps and pool plumbing?

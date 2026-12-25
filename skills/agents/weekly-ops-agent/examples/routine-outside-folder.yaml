@@ -1,0 +1,13 @@
+# Edge case: a step asks for a file outside the inputs folder. The agent refuses that step and runs the rest.
+name: Monday routine (bad path)
+approver: "Owner name"
+inputs_folder: ../skills/agents/weekly-ops-agent/examples/exports
+briefings_folder: briefings
+no_model: true
+budget: {max_model_calls_total: 12}
+steps:
+  - skill: finance/invoice-chase
+    inputs: {invoices: ../../../../finance/invoice-chase/examples/aging.csv}
+  - skill: finance/cash-flow-snapshot
+    inputs: {receivables: receivables.csv, bills: bills.csv}
+    params: {opening_balance: "5000", safety_level: "4000"}

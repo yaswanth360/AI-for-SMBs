@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "win-back output",
+  "type": "object",
+  "required": ["drafts", "flags"],
+  "properties": {
+    "drafts": {
+      "type": "array",
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "required": ["band", "last_purchase", "customers", "subject", "body"],
+        "properties": {
+          "band": {"type": "string"},
+          "last_purchase": {"type": "string"},
+          "customers": {"type": "number"},
+          "subject": {"type": "string", "maxLength": 90},
+          "body": {"type": "string", "maxLength": 900}
+        }
+      }
+    },
+    "results_summary": {"type": "string"},
+    "flags": {"type": "array", "items": {"type": "object", "required": ["type"]}}
+  }
+}

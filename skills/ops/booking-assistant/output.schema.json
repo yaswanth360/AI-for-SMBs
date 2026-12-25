@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "booking-assistant output",
+  "type": "object",
+  "required": ["replies", "handoffs", "flags"],
+  "properties": {
+    "replies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["service", "options", "body", "reminder_draft"],
+        "properties": {
+          "request_id": {"type": "string"},
+          "client_id": {"type": "string"},
+          "service": {"type": "string"},
+          "options": {
+            "type": "array",
+            "maxItems": 3,
+            "items": {"type": "object", "required": ["start"], "properties": {"start": {"type": "string"}, "resource": {"type": "string"}}}
+          },
+          "body": {"type": "string", "maxLength": 900},
+          "reminder_draft": {"type": "string", "maxLength": 400}
+        }
+      }
+    },
+    "handoffs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["reason", "summary"],
+        "properties": {"request_id": {"type": "string"}, "reason": {"type": "string"}, "summary": {"type": "string", "maxLength": 600}}
+      }
+    },
+    "flags": {
+      "type": "array",
+      "items": {"type": "object", "required": ["type"], "properties": {"type": {"type": "string"}, "detail": {"type": "string"}}}
+    }
+  }
+}

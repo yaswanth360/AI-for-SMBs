@@ -1,0 +1,7 @@
+supplier,item,unit_price,pack_size,min_qty,delivery_fee,payment_terms,lead_time_days,validity
+Valley Mill,bread flour kg,0.92,25,200,35,Net 30,5,2027-01-31
+Valley Mill,rye flour kg,1.30,25,50,35,Net 30,5,2027-01-31
+Corner Grain Co,bread flour kg,1.08,10,50,20,Net 14,2,2026-12-31
+Corner Grain Co,rye flour kg,1.42,10,20,20,Net 14,2,2026-12-31
+Hilltop Supply,bread flour kg,0.99,25,100,25,,4,
+Hilltop Supply,rye flour kg,1.25,25,25,25,,4,

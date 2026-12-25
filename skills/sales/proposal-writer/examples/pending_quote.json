@@ -1,0 +1,13 @@
+{
+  "id": "20261214-quote-builder-d4e5f6",
+  "skill": "quote-builder",
+  "kind": "quote",
+  "status": "pending",
+  "payload": {
+    "lines": [{"item": "Bookkeeping setup", "unit": "package", "qty": 1, "unit_price": 1800, "line_total": 1800}],
+    "subtotal": 1800,
+    "total": 1800,
+    "ready_to_send": false,
+    "owner_note": "Not approved yet."
+  }
+}

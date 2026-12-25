@@ -1,0 +1,8 @@
+# An invented weekly routine, used only to show what access-review reports for an agent.
+name: Monday operations check
+approver: Pat Owner
+inputs_folder: exports/2026-12-14
+steps:
+  - {skill: finance/invoice-chase, inputs: {invoices: invoices.csv}}
+  - {skill: ops/reorder-agent, inputs: {items: items.csv, suppliers: suppliers.csv, forecast: forecast.json}}
+budget: {max_model_calls_total: 10}

@@ -70,6 +70,21 @@ discounts the business didn't authorize.
 - Runner dependencies are pinned. Dependabot and a secret scanner run in CI.
 - Changes to `SECURITY.md`, `runner/` or any R2 skill need a maintainer's review (see `CODEOWNERS`).
 
+## The safety commands
+
+| Control from chapter 3 | Command |
+|---|---|
+| Redact before hosting | `python -m smb_skills redact FILE` (runs automatically on hosted routes) |
+| Wrap and screen inbound text | `python -m smb_skills screen FILE` (runs automatically on every input) |
+| Draft, then approve | `python -m smb_skills approvals list / approve ID --name N / reject ID --name N --reason R` |
+| Log every run | `python -m smb_skills audit verify` checks the hash chain in `logs/audit.jsonl` |
+| Least privilege | `python -m smb_skills access-review` lists what every skill can read and write |
+| Test before trust | `python -m smb_skills evals` re-runs every skill's test cases |
+
+The injection screen is a heuristic: it catches the common attempts and quarantines them for you.
+Wrapping inbound text as data is the main defense. The audit chain shows edited or removed lines;
+write the last line's hash down each month so a full rewrite would show too.
+
 ## Mapping to common frameworks
 These controls cover the main risks in the OWASP Top 10 for LLM Applications: prompt
 injection (rule 1), sensitive information disclosure (rules 4 and 5), excessive agency

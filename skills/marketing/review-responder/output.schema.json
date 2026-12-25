@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "review-responder output",
+  "type": "object",
+  "required": ["replies", "owner_attention", "flags"],
+  "properties": {
+    "replies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["review_id", "reply"],
+        "properties": {
+          "review_id": {"type": "string"},
+          "rating": {"type": "integer"},
+          "reply": {"type": "string", "maxLength": 500}
+        }
+      }
+    },
+    "owner_attention": {
+      "type": "array",
+      "items": {"type": "object", "required": ["review_id", "reason"], "properties": {"review_id": {"type": "string"}, "reason": {"type": "string"}}}
+    },
+    "themes": {"type": "array", "items": {"type": "object", "properties": {"theme": {"type": "string"}, "count": {"type": "integer"}}}},
+    "flags": {"type": "array", "items": {"type": "object", "required": ["type", "detail"], "properties": {"type": {"type": "string"}, "detail": {"type": "string"}}}}
+  }
+}

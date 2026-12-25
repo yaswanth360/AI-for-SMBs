@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "quote-builder output",
+  "type": "object",
+  "required": ["job_lines", "quote", "flags"],
+  "properties": {
+    "job_lines": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["item", "qty"],
+        "properties": {"item": {"type": "string"}, "qty": {"type": "number"}, "note": {"type": "string"}}
+      }
+    },
+    "quote": {
+      "type": "object",
+      "required": ["ready_to_send", "owner_note"],
+      "properties": {
+        "lines": {"type": "array"},
+        "subtotal": {"type": "number"},
+        "tax": {"type": "number"},
+        "total": {"type": "number"},
+        "assumptions": {"type": "array", "items": {"type": "string"}},
+        "ready_to_send": {"type": "boolean"},
+        "owner_note": {"type": "string"}
+      }
+    },
+    "missing_items": {"type": "array"},
+    "margin_note": {"type": "string"},
+    "flags": {
+      "type": "array",
+      "items": {"type": "object", "required": ["type"], "properties": {"type": {"type": "string"}, "detail": {"type": "string"}}}
+    }
+  }
+}

@@ -1,0 +1,7 @@
+platform,field,value
+Directory A,name,Juniper Lane Cafe
+Directory A,address,"12 Harbor Road, Millbrook"
+Directory A,phone,555-555-0142
+Directory A,website,https://juniperlane.example.com/
+Directory A,hours,Mon-Fri 7:00-15:00; Sat-Sun 8:00-14:00
+Directory A,categories,Cafe; Bakery; Breakfast restaurant

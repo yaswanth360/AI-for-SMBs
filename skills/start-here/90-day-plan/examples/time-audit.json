@@ -1,0 +1,62 @@
+{
+  "tasks": [
+    {
+      "task": "Replying to booking requests",
+      "hours": 5,
+      "value": 4,
+      "ease": 4,
+      "risk": 3,
+      "product": 240,
+      "weekly_hours": 5.0,
+      "hours_saved_per_week_if_pilot_works": 2.5,
+      "value_per_week": 75.0,
+      "value_per_year": 3900.0,
+      "rank": 1
+    },
+    {
+      "task": "Chasing overdue invoices",
+      "hours": 3,
+      "value": 4,
+      "ease": 4,
+      "risk": 4,
+      "product": 192,
+      "weekly_hours": 3.0,
+      "hours_saved_per_week_if_pilot_works": 1.5,
+      "value_per_week": 45.0,
+      "value_per_year": 2340.0,
+      "rank": 2
+    },
+    {
+      "task": "Drafting social posts",
+      "hours": 2,
+      "value": 2,
+      "ease": 5,
+      "risk": 5,
+      "product": 100,
+      "weekly_hours": 2.0,
+      "hours_saved_per_week_if_pilot_works": 1.0,
+      "value_per_week": 30.0,
+      "value_per_year": 1560.0,
+      "rank": 3
+    },
+    {
+      "task": "Setting prices",
+      "hours": 1,
+      "value": 5,
+      "ease": 2,
+      "risk": 1,
+      "product": 10,
+      "weekly_hours": 1.0,
+      "hours_saved_per_week_if_pilot_works": 0.5,
+      "value_per_week": 15.0,
+      "value_per_year": 780.0,
+      "rank": 4
+    }
+  ],
+  "pilots": [
+    "Replying to booking requests",
+    "Chasing overdue invoices",
+    "Drafting social posts"
+  ],
+  "note": "Hours saved assume the skill removes 50 percent of the task with review. Valued at 30 per hour. Do not count hours you will not use for something else."
+}

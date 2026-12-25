@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "next-best-offer output",
+  "type": "object",
+  "required": ["drafts", "flags"],
+  "properties": {
+    "drafts": {
+      "type": "array",
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["if_bought", "suggest", "count", "why", "subject", "body"],
+        "properties": {
+          "if_bought": {"type": "string"},
+          "suggest": {"type": "string"},
+          "count": {"type": "number"},
+          "why": {"type": "string"},
+          "subject": {"type": "string", "maxLength": 90},
+          "body": {"type": "string", "maxLength": 800}
+        }
+      }
+    },
+    "skipped_pairs": {"type": "array", "items": {"type": "object"}},
+    "flags": {"type": "array", "items": {"type": "object", "required": ["type"]}}
+  }
+}

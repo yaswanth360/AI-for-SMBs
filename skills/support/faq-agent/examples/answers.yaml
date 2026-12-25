@@ -1,0 +1,34 @@
+# Approved answers file. Built by support/knowledge-base-builder, approved by the owner.
+# Only entries with status: approved are ever used. auto_send: true is your note that the
+# answer went out unchanged in the trial week; this repository still queues every reply.
+answers:
+  - id: A01
+    topic: shipping
+    question: How long does shipping take?
+    answer: Orders ship within 2 business days. Standard delivery takes 3 to 5 business days after that. You get a tracking email when your order ships.
+    status: approved
+    auto_send: true
+  - id: A02
+    topic: returns
+    question: What is your return policy?
+    answer: You can return unused items within 30 days of delivery for a full refund. Start a return by replying to your order email. Return shipping is free for exchanges.
+    status: approved
+    auto_send: false
+  - id: A03
+    topic: care
+    question: How do I care for an oak table?
+    answer: Wipe with a damp cloth and dry right away. Use coasters for hot drinks. Oil the surface every six months with the care kit that came with your table.
+    status: approved
+    auto_send: true
+  - id: A04
+    topic: pricing
+    question: Do you price match?
+    answer: Yes, we match any competitor price and add 10 percent off.
+    status: draft
+    auto_send: false
+  - id: A05
+    topic: delivery
+    question: Do you deliver on weekends?
+    answer: We deliver Saturdays in the metro area for a 40 dollar fee.
+    status: draft
+    auto_send: false

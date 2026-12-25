@@ -1,0 +1,9 @@
+reply_id,date,topic_hint,question,final_answer
+R001,2026-09-03,shipping,"How long until my table ships? - Kim, kim.a@example.com","Hi Kim, orders ship within 2 business days and arrive 3 to 5 business days later. You will get a tracking email."
+R002,2026-09-19,shipping,When will my order arrive?,"Orders ship within 2 business days. Delivery takes 3 to 5 business days after that."
+R003,2026-10-02,shipping,Do you ship to Canada?,"Sorry, we only ship within the US for now."
+R004,2026-10-08,returns,"Can I return a chair? Order 7781","Yes, unused items can come back within 30 days of delivery for a full refund. Reply to your order email to start."
+R005,2026-10-21,returns,What is your return window?,"You have 14 days to return unused items."
+R006,2026-11-02,care,How do I clean an oak table?,"Wipe with a damp cloth and dry right away. Oil every six months with the care kit."
+R007,2026-11-15,care,Can I put hot plates on the table?,"Please use coasters or trivets. Heat can mark the finish."
+R008,2026-11-30,returns,Is return shipping free?,"Return shipping is free for exchanges. For refunds we deduct 25 dollars."

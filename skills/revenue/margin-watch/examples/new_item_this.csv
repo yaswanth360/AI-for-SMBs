@@ -1,0 +1,8 @@
+item,units,price,discount,unit_cost
+Latte,820,4.80,0.10,1.45
+Flat white,410,4.60,0.05,1.40
+Drip coffee,600,2.90,0.00,0.45
+Croissant,380,3.60,0.30,1.20
+Banana bread,150,3.80,0.00,1.10
+Oat milk upgrade,300,0.70,0.00,0.35
+Pumpkin spice latte,260,5.40,0.00,1.70

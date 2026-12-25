@@ -1,0 +1,11 @@
+Ten questions customers ask about a cafe in Millbrook. Ask each one, word for word, in each assistant you test.
+1. Where can I get breakfast near Harbor Road in Millbrook?
+2. Which cafe in Millbrook is open early on weekdays?
+3. Is there a bakery in Millbrook that sells fresh sourdough?
+4. Where can I order pastries for a group of 20 in Millbrook?
+5. Which cafes in Millbrook are open on Sunday morning?
+6. What is the phone number for Juniper Lane Cafe?
+7. What are the opening hours of Juniper Lane Cafe?
+8. Is there a quiet cafe in Millbrook to work from with a laptop?
+9. Which cafe in Millbrook has oat milk and vegan options?
+10. What is the website for Juniper Lane Cafe?

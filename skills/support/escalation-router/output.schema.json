@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "escalation-router output",
+  "type": "object",
+  "required": ["escalations", "not_escalated", "flags"],
+  "properties": {
+    "escalations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["case_id", "topic", "to", "urgency", "briefing"],
+        "properties": {
+          "case_id": {"type": "string"},
+          "customer_id": {"type": "string"},
+          "topic": {"enum": ["safety", "legal", "money", "repeat"]},
+          "also": {"type": "array", "items": {"type": "string"}},
+          "to": {"type": "string"},
+          "contact": {"type": "string"},
+          "urgency": {"type": "string"},
+          "briefing": {"type": "string", "maxLength": 700},
+          "suggested_first_step": {"type": "string"}
+        }
+      }
+    },
+    "not_escalated": {"type": "array"},
+    "flags": {
+      "type": "array",
+      "items": {"type": "object", "required": ["type"], "properties": {"type": {"type": "string"}, "detail": {"type": "string"}}}
+    }
+  }
+}

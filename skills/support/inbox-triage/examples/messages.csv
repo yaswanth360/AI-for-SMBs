@@ -1,0 +1,7 @@
+message_id,received_at,channel,customer_id,subject,body
+M301,2026-12-14 07:10,email,C701,Wrong size,"I ordered the medium linen shirt and got a large. Can I swap it?"
+M302,2026-12-14 07:25,email,C702,Allergic reaction,"My daughter broke out in a rash after using your lavender soap. What is in it?"
+M303,2026-12-14 07:40,chat,C703,Shipping time,"How long does shipping to Ohio take?"
+M304,2026-12-14 08:05,email,C704,Order today,"Can I still change the address on order 5521? It ships today."
+M305,2026-12-14 08:30,email,,Win a free cruise,"Congratulations! Click to claim your prize now."
+M306,2026-12-14 08:45,email,C705,Gift wrap,"Do you offer gift wrapping?"

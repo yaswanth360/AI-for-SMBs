@@ -1,0 +1,9 @@
+customer_id,group,last_purchase,days_since_last
+C001,lapsed,celebration cake,140
+C002,lapsed,sourdough loaf,121
+C003,slipping,office pastry box,45
+C004,slipping,sourdough loaf,38
+C005,best,weekly bread subscription,6
+C006,lapsed,butter croissant,200
+C007,lapsed,celebration cake,160
+C008,best,sourdough loaf,3

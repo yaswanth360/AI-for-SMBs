@@ -1,0 +1,18 @@
+# Booking rules for Fern and Comb Salon (owner approved). The slots calculator reads this file.
+services:
+  - {name: Cut and finish, minutes: 60}
+  - {name: Colour, minutes: 120}
+  - {name: Beard trim, minutes: 30}
+buffer_minutes: 10        # cleanup between clients
+step_minutes: 15          # offer start times every 15 minutes
+opening_hours:
+  mon:
+  tue: "09:00-17:00"
+  wed: "09:00-17:00"
+  thu: "10:00-19:00"
+  fri: "09:00-18:00"
+  sat: "08:00-16:00"
+  sun:
+deposits: "Colour needs a 20 dollar deposit, taken by a person by phone. Cut and finish and beard trim need no deposit."
+cancellation: "Free to cancel or move up to 24 hours before. Later cancellations may lose the deposit."
+always_handoff: [groups of 3 or more, weddings and events, special requests such as allergies or accessibility, complaints, refunds]

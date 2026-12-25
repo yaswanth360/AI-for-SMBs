@@ -1,0 +1,7 @@
+[
+  {"id": "20261214-invoice-chase-a1b2c3", "skill": "invoice-chase", "kind": "drafts", "summary": "{'customer_id': 'C014', 'stage': 'final', 'invoices': ['INV-1041', 'INV-1071']}"},
+  {"id": "20261214-invoice-chase-d4e5f6", "skill": "invoice-chase", "kind": "drafts", "summary": "{'customer_id': 'C022', 'stage': 'friendly', 'invoices': ['INV-1052', 'INV-1053']}"},
+  {"id": "20261214-follow-up-sequencer-0a1b2c", "skill": "follow-up-sequencer", "kind": "drafts", "summary": "{'quote_id': 'Q203', 'nudge': 3}"},
+  {"id": "20261214-reorder-agent-3d4e5f", "skill": "reorder-agent", "kind": "purchase_orders", "summary": "{'supplier': 'Corner Bakehouse Wholesale', 'status': 'draft, needs approval'}"},
+  {"id": "20261214-capacity-fill-6a7b8c", "skill": "capacity-fill", "kind": "offers", "summary": "{'window': 'Tue 13:00', 'offer': '15 percent off a cut, first 6 bookings'}"}
+]

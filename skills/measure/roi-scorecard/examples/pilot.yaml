@@ -1,0 +1,9 @@
+# Chapter 17's illustrative scorecard. The numbers are invented.
+name: Invoice chasing pilot
+hours_before: 3          # hours a week on the task before the pilot
+hours_after: 1           # hours a week with the skill, including review time
+hourly_value: 30         # what an hour of your time is worth, in dollars
+weeks: 4
+tool_costs: 80           # tool and setup costs for the pilot, in dollars
+cash_effect: "Overdue balance fell from 6,000 to 4,500 dollars, a cash effect of 1,500 dollars."
+customer_measure: "Customer replies asking about an invoice: 6 in the month before, 4 during the pilot."

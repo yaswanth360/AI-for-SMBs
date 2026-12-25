@@ -1,0 +1,15 @@
+# Escalation rules for Harbor View Property Management (owner's instructions)
+money_limit: 250            # refunds, credits, damage or bills above this go to the money owner
+repeat_contacts: 3          # this many contacts on one issue in 14 days counts as repeat
+people:
+  money: {name: "Dana (owner)", contact: "owner channel"}
+  safety: {name: "On-call maintenance", contact: "on-call phone"}
+  legal: {name: "Dana (owner)", contact: "owner channel"}
+  repeat: {name: "Sam (office lead)", contact: "office channel"}
+urgency:
+  safety: now
+  legal: today
+  money: today
+  repeat: today
+safety_words: [gas, smoke, fire, flood, sparks, no heat, carbon monoxide, injury, mold]
+legal_words: [lawyer, attorney, sue, small claims, tenant board, chargeback, press]

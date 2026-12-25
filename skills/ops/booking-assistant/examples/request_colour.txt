@@ -1,0 +1,4 @@
+Request ID: B102
+Channel: email
+Client: C802
+I would like to book a full colour sometime Tuesday or Wednesday next week. Mornings are best.

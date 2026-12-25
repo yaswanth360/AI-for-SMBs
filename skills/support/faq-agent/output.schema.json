@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "faq-agent output",
+  "type": "object",
+  "required": ["replies", "handoffs", "unanswered", "flags"],
+  "properties": {
+    "replies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["body", "answer_ids", "auto_send"],
+        "properties": {
+          "message_id": {"type": "string"},
+          "customer_id": {"type": "string"},
+          "body": {"type": "string", "maxLength": 1200},
+          "answer_ids": {"type": "array", "items": {"type": "string"}},
+          "auto_send": {"type": "boolean"}
+        }
+      }
+    },
+    "handoffs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["reason", "summary"],
+        "properties": {
+          "message_id": {"type": "string"},
+          "to": {"type": "string"},
+          "reason": {"type": "string"},
+          "summary": {"type": "string", "maxLength": 600}
+        }
+      }
+    },
+    "unanswered": {"type": "array", "items": {"type": "string"}},
+    "flags": {
+      "type": "array",
+      "items": {"type": "object", "required": ["type"], "properties": {"type": {"type": "string"}, "detail": {"type": "string"}}}
+    }
+  }
+}

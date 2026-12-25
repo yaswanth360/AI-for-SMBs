@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "email-campaign output",
+  "type": "object",
+  "required": ["emails", "flags"],
+  "properties": {
+    "emails": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["group", "channel", "body"],
+        "properties": {
+          "group": {"type": "string"},
+          "channel": {"enum": ["email", "sms"]},
+          "subject": {"type": "string", "maxLength": 90},
+          "body": {"type": "string", "maxLength": 1500},
+          "end_date": {"type": "string"},
+          "personal_field": {"type": "string"},
+          "customers_in_group": {"type": "integer"}
+        }
+      }
+    },
+    "before_you_send": {"type": "array", "items": {"type": "string"}},
+    "flags": {"type": "array", "items": {"type": "object", "required": ["type", "detail"], "properties": {"type": {"type": "string"}, "detail": {"type": "string"}}}}
+  }
+}

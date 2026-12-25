@@ -1,0 +1,4 @@
+From: orders at northfield-dairy.example.com
+Subject: Holiday deliveries
+
+Reminder: no deliveries on December 25 and January 1. Order by the 22nd for Christmas week.

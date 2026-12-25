@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "expense-categorizer output",
+  "type": "object",
+  "required": ["categorized_by_model", "needs_review", "flags"],
+  "properties": {
+    "categorized_by_model": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["date", "description", "amount", "category", "confidence"],
+        "properties": {
+          "date": {"type": "string"},
+          "description": {"type": "string"},
+          "amount": {"type": "number"},
+          "category": {"type": "string"},
+          "confidence": {"enum": ["high"]},
+          "why": {"type": "string"}
+        }
+      }
+    },
+    "needs_review": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["date", "description", "amount", "reason"],
+        "properties": {
+          "date": {"type": "string"},
+          "description": {"type": "string"},
+          "amount": {"type": "number"},
+          "best_guess": {"type": "string"},
+          "confidence": {"enum": ["medium", "low"]},
+          "reason": {"type": "string"}
+        }
+      }
+    },
+    "suggested_rules": {"type": "array", "items": {"type": "object", "properties": {"pattern": {"type": "string"}, "category": {"type": "string"}}}},
+    "flags": {"type": "array", "items": {"type": "object", "required": ["type"]}}
+  }
+}

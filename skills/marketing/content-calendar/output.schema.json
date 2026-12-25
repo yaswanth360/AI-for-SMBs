@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "content-calendar output",
+  "type": "object",
+  "required": ["posts", "flags"],
+  "properties": {
+    "posts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["date", "channel", "type", "caption"],
+        "properties": {
+          "date": {"type": "string"},
+          "channel": {"type": "string"},
+          "type": {"enum": ["useful", "proof", "offer"]},
+          "goal": {"type": "string"},
+          "caption": {"type": "string", "maxLength": 600},
+          "end_date": {"type": "string"},
+          "image_idea": {"type": "string"},
+          "cta": {"type": "string"}
+        }
+      }
+    },
+    "mix": {"type": "object", "properties": {"useful": {"type": "integer"}, "proof": {"type": "integer"}, "offer": {"type": "integer"}}},
+    "review_time_minutes": {"type": "integer"},
+    "flags": {"type": "array", "items": {"type": "object", "required": ["type", "detail"], "properties": {"type": {"type": "string"}, "detail": {"type": "string"}}}}
+  }
+}

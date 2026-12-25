@@ -1,0 +1,12 @@
+{
+  "id": "20261214-review-responder-def456",
+  "skill": "review-responder",
+  "kind": "replies",
+  "summary": "Reply to review R-102 (2 stars)",
+  "payload": {
+    "review_id": "R-102",
+    "reply": "We are sorry about the cold coffee. Every order next month is free for you."
+  },
+  "proposed_at": "2026-12-14T09:00:00+00:00",
+  "status": "pending"
+}

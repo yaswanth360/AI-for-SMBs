@@ -1,0 +1,12 @@
+Call transcript. Brightway Tutoring. 2026-12-11 16:05. Caller ID 555-0142. Customer C501.
+Staff (Mina): Brightway Tutoring, this is Mina.
+Caller: Hi, this is Jordan Pell. My daughter Ava is in your Tuesday algebra group.
+Caller: Her school test is on January 9 and she is still stuck on word problems.
+Staff (Mina): Thanks for telling us. Would extra sessions help before the test?
+Caller: Yes, two extra sessions if possible. Mornings over the winter break are best.
+Staff (Mina): I will check with her tutor, Leo, and send you options by Monday.
+Caller: Also, can you email me last month's invoice? I cannot find it.
+Staff (Mina): Sure, I will ask the office to resend it. Is jordan.pell@example.com still right?
+Caller: Yes. And please send her practice worksheets for the break.
+Staff (Mina): I will ask Leo for those too. Anything else?
+Caller: No, thanks. Call me on 555-0142 if anything changes.

@@ -1,0 +1,8 @@
+# Illustrative: a yoga studio sizing the area within 3 kilometers (book chapter 5). Invented numbers.
+base: 52000
+base_label: people living or working within 3 km
+steps:
+  - {name: office workers, share: 0.45, source: "city business count (check your own)"}
+  - {name: exercise at least weekly, share: 0.35}
+  - {name: would pay for a class pass, share: 0.08}
+value_per_customer: 540

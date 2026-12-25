@@ -1,0 +1,8 @@
+# The same illustration written with percent signs. The calculator reads "70%" as 0.70.
+base: 40000
+base_label: people living within the practice's area
+steps:
+  - {name: adults, share: "70%"}
+  - {name: adults who visit a dentist in a year, share: "60%"}
+  - {name: visitors who would consider a new dentist, share: "15%"}
+value_per_customer: 400

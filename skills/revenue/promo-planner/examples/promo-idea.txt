@@ -1,0 +1,6 @@
+Business: Corner Crust Bakery (fake example).
+Idea: 20 percent off all sourdough loaves on weekday afternoons for two weeks.
+Usual sales: about 200 loaves in two weeks. The oven can bake at most 300 loaves in two weeks.
+Gross margin on a loaf: 40 percent of price.
+Audience: customers on our email list who agreed to offers.
+Do not go below a 15 percent margin on any item.

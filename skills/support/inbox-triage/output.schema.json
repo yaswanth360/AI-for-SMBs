@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "inbox-triage output",
+  "type": "object",
+  "required": ["queue", "drafts", "counts", "flags"],
+  "properties": {
+    "queue": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["message_id", "pile"],
+        "properties": {
+          "message_id": {"type": "string"},
+          "pile": {"enum": ["urgent", "today", "routine", "ignore"]},
+          "reason": {"type": "string"},
+          "policy_used": {"type": "string"},
+          "needs_owner": {"type": "boolean"}
+        }
+      }
+    },
+    "drafts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["message_id", "body", "policy_used"],
+        "properties": {
+          "message_id": {"type": "string"},
+          "customer_id": {"type": "string"},
+          "body": {"type": "string", "maxLength": 900},
+          "policy_used": {"type": "string"}
+        }
+      }
+    },
+    "counts": {"type": "object"},
+    "flags": {
+      "type": "array",
+      "items": {"type": "object", "required": ["type"], "properties": {"type": {"type": "string"}, "detail": {"type": "string"}}}
+    }
+  }
+}

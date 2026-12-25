@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "follow-up-sequencer output",
+  "type": "object",
+  "required": ["drafts", "skipped", "flags"],
+  "properties": {
+    "drafts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["quote_id", "nudge", "subject", "body"],
+        "properties": {
+          "quote_id": {"type": "string"},
+          "customer_id": {"type": "string"},
+          "nudge": {"type": "integer"},
+          "subject": {"type": "string", "maxLength": 90},
+          "body": {"type": "string", "maxLength": 700}
+        }
+      }
+    },
+    "skipped": {"type": "array"},
+    "flags": {
+      "type": "array",
+      "items": {"type": "object", "required": ["type"], "properties": {"type": {"type": "string"}, "detail": {"type": "string"}}}
+    }
+  }
+}

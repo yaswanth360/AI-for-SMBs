@@ -1,0 +1,4 @@
+customer_id,date,amount,items
+C301,2026-10-01,20,candle; matches
+C302,2026-10-03,20,candle; matches
+C303,2026-11-02,15,soap

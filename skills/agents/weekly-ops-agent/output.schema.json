@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "weekly-ops-agent briefing summary",
+  "type": "object",
+  "required": ["decisions", "at_risk", "failed_skills", "flags"],
+  "properties": {
+    "decisions": {
+      "type": "array",
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "required": ["approval_id", "skill", "why_now"],
+        "properties": {"approval_id": {"type": "string"}, "skill": {"type": "string"}, "why_now": {"type": "string"}}
+      }
+    },
+    "at_risk": {"type": "array", "items": {"type": "string"}},
+    "failed_skills": {"type": "array", "items": {"type": "string"}},
+    "flags": {"type": "array", "items": {"type": "object", "required": ["type"]}}
+  }
+}
